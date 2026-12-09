@@ -70,8 +70,6 @@ MASTER_LABELS = (
 
 
 
-#the function below takes every features of a person and starts scanning them
-
 """
 The function below implements a scanning process for each image in the database by taking the attributes from witness's discription.
 It will take simple words like long, blonde, light and many other words, and convert into simple sentence form, so the AI model can understand.
@@ -120,8 +118,7 @@ def AI_scanner(witness_provided_data):
                             highest_score = score
                             best_label = label
                   return best_label
-
-           ###################################################################################################    
+ 
               
                if "Gender" in witness_provided_data:
                   witness_gender = witness_provided_data["Gender"]["value"]
@@ -132,7 +129,7 @@ def AI_scanner(witness_provided_data):
                   else:
                      current_set[witness_gender] = 0
 
-               ############################################################################
+              
                if "Hair color" in witness_provided_data:
                   witness_hair_colour = witness_provided_data["Hair color"]["value"]
                   best_hair_colour = return_best_label(HAIR_COLOUR)
@@ -142,7 +139,6 @@ def AI_scanner(witness_provided_data):
                   else:
                      current_set[witness_hair_colour] = 0
 
-              ###############################################################################
                if "Age" in witness_provided_data:
                    witness_age = witness_provided_data["Age"]["value"]
                    best_age = return_best_label(AGE)
@@ -152,7 +148,7 @@ def AI_scanner(witness_provided_data):
                    else:
                       current_set[witness_age] = 0       
 
-              ################################################################################
+                
                if "Hair length" in witness_provided_data:
                   witness_hair_length = witness_provided_data["Hair length"]["value"]
                   best_hair_length = return_best_label(HAIR_LENGTH)
@@ -162,7 +158,7 @@ def AI_scanner(witness_provided_data):
                   else:
                      current_set[witness_hair_length] = 0
 
-               ##############################################################################
+  
                if "Facial hair" in witness_provided_data:
                   witness_facial_hair_type = witness_provided_data["Facial hair"]["value"]
                   best_facial_hair_type = return_best_label(FACIAL_HAIR_TYPE)
@@ -172,7 +168,7 @@ def AI_scanner(witness_provided_data):
                   else:
                      current_set[witness_facial_hair_type] = 0
 
-               #########################################################################################
+      
             
                if "Skin colour" in witness_provided_data:
                   witness_skin_colour = witness_provided_data["Skin colour"]["value"]
@@ -182,7 +178,6 @@ def AI_scanner(witness_provided_data):
                      current_set[witness_skin_colour] = 1
                   else:
                      current_set[witness_skin_colour] = 0  
-                #####################################################################      
                       
                  #array_of_sets = [{feature_name1 : 1, feature_name2 : 0, image_path: "...."}, {.......}]
 
@@ -220,7 +215,7 @@ def AI_scanner(witness_provided_data):
 
     for image_path_for_match in suspect_vs_matches:
         if suspect_vs_matches[image_path_for_match] >= return_threshold:     #suspect_vs_matches[image_path_for_match] is match_score for each image > threshold
-            priority_images.append(image_path_for_match)                    #priortiy_images is the array that contains all the image paths which exceeded the threshold
+            priority_images.append(image_path_for_match)                  #priortiy_images is the array that contains all the image paths which exceeded the threshold
 
     return priority_images
 
