@@ -6,6 +6,8 @@ def getInfo() -> dict[str, str | int]:
     map = {}
     threshold = 70
 
+
+    #I made these domains, which simply tell us what parameters are ideal for AI model
     AVAILABLE_COLOURS = ["blonde", "black", "brown", "red", "gray", "white", "ginger", "blue", "pink", "purple"]
     AVAILABLE_LENGTHS = ["long", "short", "medium"]
     AVAILABLE_FACIAL_HAIR = ["beard", "mustache", "stubble"]
@@ -22,8 +24,8 @@ def getInfo() -> dict[str, str | int]:
     #The inputs should take while loop so whenever the customer makes mistakes or typos the program will shot down immidietly which is not the best way to handle this issue.!!!!!!!!!!    
 
     # 1. Suspect Gender
-    def gender_reveal() -> dict[str, str | int]:
-        gender = input("Is your person male?(yes/no): ").strip().lower()
+    def gender_reveal() -> dict[str, str | int]:   #the -> part is not gonna get compiled, its just for myself to know what the function returns.
+        gender = input("Is your person male?(yes/no): ").strip().lower()     # it is important to know how to manipulate user input. Take the stripped and lowered input
         if gender in ["yes", "no"]:
             if gender == "yes":  
               gender_score = int(input("How sure are you on a scale from 0 to 100?: "))
