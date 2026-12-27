@@ -56,7 +56,7 @@ def find_matches(feature_vector, limit=10):
     connection = None
     try:
         connection = mysql.connector.connect(
-            host="localhost",
+            host="localhost", #you can take your PC IP address for demo version
             user="your_user",
             password="your_password",
             database="your_database",
