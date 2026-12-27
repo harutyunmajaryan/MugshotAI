@@ -4,6 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![mysql-connector-python](https://img.shields.io/badge/mysql--connector--python-00758F?logo=mysql&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?logo=huggingface&logoColor=black)
 
 </div>
 
@@ -43,6 +44,7 @@ Eyewitness descriptions are rarely certain, so each feature is quantified on a c
 | Language | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
 | Database | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) |
 | Driver | ![mysql-connector-python](https://img.shields.io/badge/mysql--connector--python-00758F?logo=mysql&logoColor=white) |
+| NLP / ML | ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?logo=huggingface&logoColor=black) |
 
 ## 🔍 Example
 
@@ -75,16 +77,6 @@ def find_matches(criteria, limit=10):
     finally:
         if connection is not None and connection.is_connected():
             connection.close()
-```
-
-## 🚀 Getting started
-
-**Prerequisites:** Python 3 and access to a MySQL database.
-
-```bash
-pip install mysql-connector-python
-python3 database_connect.py
-```
 
 
 
