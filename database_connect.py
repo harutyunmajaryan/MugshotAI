@@ -9,11 +9,11 @@ import mysql.connector
 
 
 connection = mysql.connector.connect(
-    host="172.17.128.1", 
-    user="root",
-    password="", 
-    port=3308,    
-    database="JJ", 
+    host="172.17.128.1",  # PC IP address is used for demo version.
+    user="root",          #choose your username
+    password="",          #and password, if there is one
+    port=3308,            #make sure that you connect to the right port from XAMPP, also dont forget to connect MySQL and Apache in XAMPP
+    database="JJ",        #this is the name of your database, if you go to databases folder and click to database.sql file you will see that the name is JJ.
 )
 
 
@@ -90,5 +90,6 @@ for row in rows:
 asyncio.run(speak("Thats all I have Harutyun, thanks for your support and patience.")) 
 cursor.close()
 connection.close()
+#Make sure to close everything at the end.
 
 
